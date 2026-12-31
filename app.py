@@ -7,7 +7,7 @@ st.set_page_config(page_title="Spotify Hits EDA Dashboard", layout="wide")
 
 # Dataset path (make sure songs_normalize.csv is inside data/ folder)
 DATA_PATH = "data/songs_normalize.csv"
-
+DATA_PATH = "songs_normalize.csv"
 @st.cache_data
 def load_data(path):
     df = pd.read_csv(path, encoding="utf-8-sig")
